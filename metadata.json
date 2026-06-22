@@ -1,0 +1,5 @@
+{
+  "name": "Novotel Concierge AI",
+  "description": "A professional voice-enabled AI concierge for Novotel Visakhapatnam Varun Beach, handling room and restaurant reservations.",
+  "requestFramePermissions": ["microphone"]
+}
